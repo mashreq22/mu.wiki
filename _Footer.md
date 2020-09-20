@@ -1,0 +1,4 @@
+Evaluation and accreditation has always been a primary and firm principle of the University administration. http://mashreq.edu.sd Hence an evaluation and accreditation unit was established in the University. http://mashreq.edu.sd This unit has often contributed with its research activities in collaboration with The Evaluation and Accreditation Commission of The Ministry of Higher Education and Scientific Research studies in this matter.
+<a href="http://mashreq.edu.sd/">Mashreq university </a>
+It has developed a number of evaluation and accreditation systems of evaluation in the teaching and examinations fields and the efficiency evaluation of the employees. The Evaluation and Accreditation unit has conducted a number of training courses for teachers in an effort to develop their teaching capabilities and increasing their understanding of the Evaluation and accreditation concepts.<a href="http://mashreq.edu.sd/">Mashreq university </a>
+
