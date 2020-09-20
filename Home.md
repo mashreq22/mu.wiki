@@ -1,0 +1,4 @@
+WelcThe teaching and administrative staff comprises highly educated and well experienced members. Expatriate teaching staff with rare specialties has also been recruited; some of them are assigned in the deanship of certain departments of the University. http://mashreq.edu.sd ome to the mu wiki!
+It is the University's 
+<a href="http://mashreq.edu.sd/">Mashreq university </a> policy to recruit adequate number of teaching assistants due to their vital role in assisting the students to reach the required academic standards. Thus well paid and privileged teaching assistants are exerting extra efforts to bridge the gaps hence helping them to reach the required academic standard. Teaching assistants usually split the students into smaller groups in order to facilitate his closer supervisory role in following up of individual students academic and personal problems as well.
+<a href="http://mashreq.edu.sd/">Mashreq university </a>
